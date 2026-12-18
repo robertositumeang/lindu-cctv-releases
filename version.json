@@ -1,8 +1,8 @@
 {
-  "versionCode": 3,
-  "versionName": "2.0.0",
-  "apkUrl": "https://github.com/robertositumeang/lindu-cctv-releases/releases/download/v2.0.0/LINDU-CCTV-OSS-Native-v2.0.0-release.apk",
-  "sha256": "b48d80a756fc4ccf2c556152ae25b02eda1397ca972fb0b6f271b3b8abb832a1",
-  "changelog": "- Migrasi penuh ke Android Native Kotlin + Jetpack Compose (performa jauh lebih ringan & responsif)\n- Login + 2FA TOTP + Auto-Deteksi Server OSS & Root CA tertanam (TlsHelper)\n- Test Ping: KPI filter, vendor chip, Start/Stop Ping, bottom sheet detail\n- Live Stream + Touch PTZ: Tap-to-Play, Cam 1/2/Dual, SD/HD/LITE, Snapshot, Fullscreen Landscape\n- Motion & Watchlist: ExoPlayer MP4 native, filter Human Only, Auto-Fill Online (60 Site)\n- Playback Record: Sticky player 16:9 + filter bottom sheet\n- In-App Auto-Update otomatis + verifikasi SHA-256 & menu Cek Update (v2.0.0)",
+  "versionCode": 4,
+  "versionName": "2.1.0",
+  "apkUrl": "https://github.com/robertositumeang/lindu-cctv-releases/releases/download/v2.1.0/LINDU-CCTV-OSS-Native-v2.1.0-release.apk",
+  "sha256": "bb6aec3eae7d8b00172623b55ff5d025b463fbea5b6f63b4ae061683aa76da07",
+  "changelog": "- Redesign halaman Login futuristik dengan animasi radar NOC, grid koordinat, dan emblem baru\n- Dukungan 2 tema (Gelap / Terang) + mode Otomatis mengikuti pengaturan HP (tersimpan permanen)\n- Layout adaptif penuh Portrait & Landscape (NavigationRail di landscape, grid 2 kolom di Ping/Motion, split side-by-side di Login/Live/Playback)\n- Komponen pencarian minimalis modern (MinimalSearchBar) dengan animasi fokus & tombol hapus\n- Animasi & transisi halus di seluruh layar: fade-slide antar tab, shimmer skeleton saat loading, live pulse dot, dan efek tekan (press scale) pada tombol & kartu",
   "forceUpdate": false
 }
