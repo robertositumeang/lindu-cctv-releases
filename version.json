@@ -1,8 +1,8 @@
 {
-  "versionCode": 2,
-  "versionName": "1.0.1",
-  "apkUrl": "https://github.com/robertositumeang/lindu-cctv-releases/releases/download/v1.0.1/LINDU-CCTV-OSS-v1.0.1-release.apk",
-  "sha256": "d08ed20042083a2e6c42b3e56487fbc3ff23053b5c6adc50cd39e8bc7d71bd25",
-  "changelog": "- Auto-Deteksi jalur server OSS aktif (ZeroTier 10.13.178.67, Tailscale 100.94.27.61, LAN 192.168.18.250, Domain Utama)\n- Perbaikan tombol Cek Koneksi via probe native HTTPS (tanpa kendala CORS file://)\n- Sistem In-App Auto-Update otomatis + tombol Cek Update di Menu Aplikasi\n- Verifikasi checksum SHA-256 & FileProvider installer APK langsung di HP",
+  "versionCode": 3,
+  "versionName": "2.0.0",
+  "apkUrl": "https://github.com/robertositumeang/lindu-cctv-releases/releases/download/v2.0.0/LINDU-CCTV-OSS-Native-v2.0.0-release.apk",
+  "sha256": "b48d80a756fc4ccf2c556152ae25b02eda1397ca972fb0b6f271b3b8abb832a1",
+  "changelog": "- Migrasi penuh ke Android Native Kotlin + Jetpack Compose (performa jauh lebih ringan & responsif)\n- Login + 2FA TOTP + Auto-Deteksi Server OSS & Root CA tertanam (TlsHelper)\n- Test Ping: KPI filter, vendor chip, Start/Stop Ping, bottom sheet detail\n- Live Stream + Touch PTZ: Tap-to-Play, Cam 1/2/Dual, SD/HD/LITE, Snapshot, Fullscreen Landscape\n- Motion & Watchlist: ExoPlayer MP4 native, filter Human Only, Auto-Fill Online (60 Site)\n- Playback Record: Sticky player 16:9 + filter bottom sheet\n- In-App Auto-Update otomatis + verifikasi SHA-256 & menu Cek Update (v2.0.0)",
   "forceUpdate": false
 }
