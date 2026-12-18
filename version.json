@@ -1,0 +1,8 @@
+{
+  "versionCode": 2,
+  "versionName": "1.0.1",
+  "apkUrl": "https://github.com/robertositumeang/lindu-cctv-releases/releases/download/v1.0.1/LINDU-CCTV-OSS-v1.0.1-release.apk",
+  "sha256": "d08ed20042083a2e6c42b3e56487fbc3ff23053b5c6adc50cd39e8bc7d71bd25",
+  "changelog": "- Auto-Deteksi jalur server OSS aktif (ZeroTier 10.13.178.67, Tailscale 100.94.27.61, LAN 192.168.18.250, Domain Utama)\n- Perbaikan tombol Cek Koneksi via probe native HTTPS (tanpa kendala CORS file://)\n- Sistem In-App Auto-Update otomatis + tombol Cek Update di Menu Aplikasi\n- Verifikasi checksum SHA-256 & FileProvider installer APK langsung di HP",
+  "forceUpdate": false
+}
