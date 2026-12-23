@@ -1,8 +1,8 @@
 {
-  "versionCode": 12,
-  "versionName": "2.3.4",
-  "apkUrl": "https://github.com/robertositumeang/lindu-cctv-releases/releases/download/v2.3.4/LINDU-CCTV-OSS-Native-v2.3.4-release.apk",
-  "sha256": "c9fadd5e42d9526a142002d5c84c628aa24278cdf57ad0e291706feca1e8acf7",
-  "changelog": "- Tata letak layar pembuka (Loading) diperbarui: logo dan judul LINDU CCTV Apps diposisikan lebih ke atas, animasi 3D BTS CCTV Vision diposisikan lebih ke bawah agar lebih jelas terpisah\n- Transisi kontinu mulus dari Loading ke Login: animasi 3D BTS, logo, dan judul meluncur langsung ke posisinya di header Login tanpa reset\n- Animasi 3-titik loading memudar halus, bar status VPN & tema muncul bertahap, dan kartu Login meluncur naik (atau dari kanan di mode landscape)",
+  "versionCode": 13,
+  "versionName": "2.3.5",
+  "apkUrl": "https://github.com/robertositumeang/lindu-cctv-releases/releases/download/v2.3.5/LINDU-CCTV-OSS-Native-v2.3.5-release.apk",
+  "sha256": "b58bd29812f6a687ada23e736a16d6258bd623fde6ad453ee02d6ad91b5ffaaf",
+  "changelog": "- Perbaikan total streaming FiberHome (340 site subnet 100.1.0.0/16 & RSU 100.6.0.0/16 kini diizinkan di server OSS, error HTTP 422 teratasi)\n- Optimalisasi routing Paket 10 ke Bridge 2 (latency turun dari ~319 ms ke ~12 ms)\n- Percepatan Live Stream mobile: default kualitas LITE lebih hemat bandwidth & cepat, deteksi koneksi lambat otomatis turun ke LITE setelah 12 detik\n- Efisiensi polling & CPU: lewati decode Base64 untuk frame identik, kurangi RPC status jadi tiap 1 detik, serta start/stop mode Dual secara paralel tanpa saling membatalkan",
   "forceUpdate": false
 }
