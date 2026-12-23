@@ -1,8 +1,8 @@
 {
-  "versionCode": 4,
-  "versionName": "2.1.0",
-  "apkUrl": "https://github.com/robertositumeang/lindu-cctv-releases/releases/download/v2.1.0/LINDU-CCTV-OSS-Native-v2.1.0-release.apk",
-  "sha256": "bb6aec3eae7d8b00172623b55ff5d025b463fbea5b6f63b4ae061683aa76da07",
-  "changelog": "- Redesign halaman Login futuristik dengan animasi radar NOC, grid koordinat, dan emblem baru\n- Dukungan 2 tema (Gelap / Terang) + mode Otomatis mengikuti pengaturan HP (tersimpan permanen)\n- Layout adaptif penuh Portrait & Landscape (NavigationRail di landscape, grid 2 kolom di Ping/Motion, split side-by-side di Login/Live/Playback)\n- Komponen pencarian minimalis modern (MinimalSearchBar) dengan animasi fokus & tombol hapus\n- Animasi & transisi halus di seluruh layar: fade-slide antar tab, shimmer skeleton saat loading, live pulse dot, dan efek tekan (press scale) pada tombol & kartu",
+  "versionCode": 6,
+  "versionName": "2.2.0",
+  "apkUrl": "https://github.com/robertositumeang/lindu-cctv-releases/releases/download/v2.2.0/LINDU-CCTV-OSS-Native-v2.2.0-release.apk",
+  "sha256": "ba5a49b939a0952b7be7b271b8185f71eec47b4aa5abd6067b9dd60088a7f665",
+  "changelog": "- Splash pembuka baru dengan animasi brand & transisi masuk halus sambil cek sesi otomatis\n- Halaman Login curved wave (atas di Portrait, samping di Landscape) dengan tema header navy kontras di mode Terang & Gelap\n- Tombol Login & 2FA morphing (menyusut menjadi kapsul 3 titik loading) + animasi shake halus saat gagal\n- Transisi Circular Reveal dari Login/Splash ke halaman utama & angka KPI Test Ping count-up\n- Floating Pill Bottom Bar (Portrait) dan Floating Pill Nav Rail (Landscape) dengan indikator geser halus\n- Perapihan menyeluruh mengikuti 5 aturan spacing UI (skala 8/16/24 dp, margin 16 dp seragam, padding kartu merata, tombol minimal 48 dp)",
   "forceUpdate": false
 }
