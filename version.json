@@ -1,8 +1,8 @@
 {
-  "versionCode": 8,
-  "versionName": "2.3.0",
-  "apkUrl": "https://github.com/robertositumeang/lindu-cctv-releases/releases/download/v2.3.0/LINDU-CCTV-OSS-Native-v2.3.0-release.apk",
-  "sha256": "922bd90757eed9235435531acb7c005673dac42fdfe461f4ea801ac68a454c01",
-  "changelog": "- Tab Admin (khusus Superuser): Setup NVR, Topology, Vendor Accounts / AI Gemini / Telegram, Setup User, Backup DB & Arsip, serta Profil & Sesi\n- Setup NVR: tambah/deteksi/edit/hapus NVR, cek kesehatan HDD, dan sinkronisasi waktu WIB/WITA/WIT\n- Topology: visualisasi Server OSS, node Bridge B1/B2/B3, klaster vendor, dan NVR langsung\n- Vendor Accounts, AI & Telegram: kelola kredensial, tes koneksi, sinkronisasi katalog, optimasi RAM bridge, API key Gemini, dan tes notifikasi Telegram\n- Setup User: tambah/edit pengguna, aktif/nonaktif, ubah role, reset password, reset 2FA, dan hapus pengguna\n- Backup DB & Arsip: status DB/disk, Snap DB/Full, Unduh DB, Sync Arsip, Restore (konfirmasi RESTORE + 2FA), dan hapus snapshot\n- Profil & Keamanan (semua pengguna): edit profil, ganti password, dan cabut sesi aktif lain dari menu atas\n- Routing Paket Bridge (khusus Superuser): pilih Auto/B1/B2/B3 per Paket 11 & Paket 10, Clean Cache, dan Optimize RAM langsung dari status Bridge",
+  "versionCode": 9,
+  "versionName": "2.3.1",
+  "apkUrl": "https://github.com/robertositumeang/lindu-cctv-releases/releases/download/v2.3.1/LINDU-CCTV-OSS-Native-v2.3.1-release.apk",
+  "sha256": "f37d68146eb2b3c0e8767189c2ed7d581abe9832b4eb6574ae079ed27e76a799",
+  "changelog": "- Penyederhanaan halaman Login: hapus IP server di atas, ganti menjadi status ringkas VPN Online / VPN Offline\n- Hapus badge Internal Root CA TLS Active di header Login\n- Area biru header Login dibuat lebih tinggi dengan logo dan judul yang diperbesar serta diturunkan agar proporsi halaman lebih seimbang\n- Hapus bagian Jalur Server Cepat dan tombol Custom URL; diganti langsung dengan tombol Auto-Deteksi Server\n- Penyesuaian proporsi yang sama untuk mode portrait dan landscape",
   "forceUpdate": false
 }
