@@ -1,8 +1,8 @@
 {
-  "versionCode": 6,
-  "versionName": "2.2.0",
-  "apkUrl": "https://github.com/robertositumeang/lindu-cctv-releases/releases/download/v2.2.0/LINDU-CCTV-OSS-Native-v2.2.0-release.apk",
-  "sha256": "ba5a49b939a0952b7be7b271b8185f71eec47b4aa5abd6067b9dd60088a7f665",
-  "changelog": "- Splash pembuka baru dengan animasi brand & transisi masuk halus sambil cek sesi otomatis\n- Halaman Login curved wave (atas di Portrait, samping di Landscape) dengan tema header navy kontras di mode Terang & Gelap\n- Tombol Login & 2FA morphing (menyusut menjadi kapsul 3 titik loading) + animasi shake halus saat gagal\n- Transisi Circular Reveal dari Login/Splash ke halaman utama & angka KPI Test Ping count-up\n- Floating Pill Bottom Bar (Portrait) dan Floating Pill Nav Rail (Landscape) dengan indikator geser halus\n- Perapihan menyeluruh mengikuti 5 aturan spacing UI (skala 8/16/24 dp, margin 16 dp seragam, padding kartu merata, tombol minimal 48 dp)",
+  "versionCode": 7,
+  "versionName": "2.2.1",
+  "apkUrl": "https://github.com/robertositumeang/lindu-cctv-releases/releases/download/v2.2.1/LINDU-CCTV-OSS-Native-v2.2.1-release.apk",
+  "sha256": "e0625eff6c1e242eab22c2a84af89fed557e37d9ee783b681abe92de7bf95b77",
+  "changelog": "- Penyempurnaan halaman Login: tambahan pemilih Jalur Server Cepat (ZeroTier, Tailscale, LAN Kantor), tombol Auto-Deteksi Server, dan Custom URL di bawah tombol Masuk agar proporsional\n- Perbaikan kontras ikon status bar (putih) di layar Splash & Login pada mode Terang\n- Emblem brand memakai tema dark-cyan glass di header navy pada mode Terang & Gelap\n- Input Username/Password di mode Terang lebih menyatu dan badge versi di samping judul Login dirapikan\n- Footer halaman Login dipin di bagian bawah menjadi \"Lindu CCTV • v2.2.1\"",
   "forceUpdate": false
 }
