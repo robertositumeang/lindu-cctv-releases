@@ -1,8 +1,8 @@
 {
-  "versionCode": 11,
-  "versionName": "2.3.3",
-  "apkUrl": "https://github.com/robertositumeang/lindu-cctv-releases/releases/download/v2.3.3/LINDU-CCTV-OSS-Native-v2.3.3-release.apk",
-  "sha256": "d41855603dd5eee8d961864903a40233a70686c214a048585155ee0c32f699a5",
-  "changelog": "- Penyesuaian teks merek di layar Loading dan Login menjadi LINDU CCTV Apps (footer: LINDU CCTV Apps • v2.3.3)\n- Pesan izin install APK disesuaikan menjadi LINDU CCTV\n- Nama aplikasi di launcher HP tetap LINDU CCTV agar rapi dan tidak terpotong",
+  "versionCode": 12,
+  "versionName": "2.3.4",
+  "apkUrl": "https://github.com/robertositumeang/lindu-cctv-releases/releases/download/v2.3.4/LINDU-CCTV-OSS-Native-v2.3.4-release.apk",
+  "sha256": "c9fadd5e42d9526a142002d5c84c628aa24278cdf57ad0e291706feca1e8acf7",
+  "changelog": "- Tata letak layar pembuka (Loading) diperbarui: logo dan judul LINDU CCTV Apps diposisikan lebih ke atas, animasi 3D BTS CCTV Vision diposisikan lebih ke bawah agar lebih jelas terpisah\n- Transisi kontinu mulus dari Loading ke Login: animasi 3D BTS, logo, dan judul meluncur langsung ke posisinya di header Login tanpa reset\n- Animasi 3-titik loading memudar halus, bar status VPN & tema muncul bertahap, dan kartu Login meluncur naik (atau dari kanan di mode landscape)",
   "forceUpdate": false
 }
