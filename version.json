@@ -1,8 +1,8 @@
 {
-  "versionCode": 7,
-  "versionName": "2.2.1",
-  "apkUrl": "https://github.com/robertositumeang/lindu-cctv-releases/releases/download/v2.2.1/LINDU-CCTV-OSS-Native-v2.2.1-release.apk",
-  "sha256": "e0625eff6c1e242eab22c2a84af89fed557e37d9ee783b681abe92de7bf95b77",
-  "changelog": "- Penyempurnaan halaman Login: tambahan pemilih Jalur Server Cepat (ZeroTier, Tailscale, LAN Kantor), tombol Auto-Deteksi Server, dan Custom URL di bawah tombol Masuk agar proporsional\n- Perbaikan kontras ikon status bar (putih) di layar Splash & Login pada mode Terang\n- Emblem brand memakai tema dark-cyan glass di header navy pada mode Terang & Gelap\n- Input Username/Password di mode Terang lebih menyatu dan badge versi di samping judul Login dirapikan\n- Footer halaman Login dipin di bagian bawah menjadi \"Lindu CCTV • v2.2.1\"",
+  "versionCode": 8,
+  "versionName": "2.3.0",
+  "apkUrl": "https://github.com/robertositumeang/lindu-cctv-releases/releases/download/v2.3.0/LINDU-CCTV-OSS-Native-v2.3.0-release.apk",
+  "sha256": "922bd90757eed9235435531acb7c005673dac42fdfe461f4ea801ac68a454c01",
+  "changelog": "- Tab Admin (khusus Superuser): Setup NVR, Topology, Vendor Accounts / AI Gemini / Telegram, Setup User, Backup DB & Arsip, serta Profil & Sesi\n- Setup NVR: tambah/deteksi/edit/hapus NVR, cek kesehatan HDD, dan sinkronisasi waktu WIB/WITA/WIT\n- Topology: visualisasi Server OSS, node Bridge B1/B2/B3, klaster vendor, dan NVR langsung\n- Vendor Accounts, AI & Telegram: kelola kredensial, tes koneksi, sinkronisasi katalog, optimasi RAM bridge, API key Gemini, dan tes notifikasi Telegram\n- Setup User: tambah/edit pengguna, aktif/nonaktif, ubah role, reset password, reset 2FA, dan hapus pengguna\n- Backup DB & Arsip: status DB/disk, Snap DB/Full, Unduh DB, Sync Arsip, Restore (konfirmasi RESTORE + 2FA), dan hapus snapshot\n- Profil & Keamanan (semua pengguna): edit profil, ganti password, dan cabut sesi aktif lain dari menu atas\n- Routing Paket Bridge (khusus Superuser): pilih Auto/B1/B2/B3 per Paket 11 & Paket 10, Clean Cache, dan Optimize RAM langsung dari status Bridge",
   "forceUpdate": false
 }
