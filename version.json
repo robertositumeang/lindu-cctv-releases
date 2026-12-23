@@ -1,8 +1,8 @@
 {
-  "versionCode": 9,
-  "versionName": "2.3.1",
-  "apkUrl": "https://github.com/robertositumeang/lindu-cctv-releases/releases/download/v2.3.1/LINDU-CCTV-OSS-Native-v2.3.1-release.apk",
-  "sha256": "f37d68146eb2b3c0e8767189c2ed7d581abe9832b4eb6574ae079ed27e76a799",
-  "changelog": "- Penyederhanaan halaman Login: hapus IP server di atas, ganti menjadi status ringkas VPN Online / VPN Offline\n- Hapus badge Internal Root CA TLS Active di header Login\n- Area biru header Login dibuat lebih tinggi dengan logo dan judul yang diperbesar serta diturunkan agar proporsi halaman lebih seimbang\n- Hapus bagian Jalur Server Cepat dan tombol Custom URL; diganti langsung dengan tombol Auto-Deteksi Server\n- Penyesuaian proporsi yang sama untuk mode portrait dan landscape",
+  "versionCode": 10,
+  "versionName": "2.3.2",
+  "apkUrl": "https://github.com/robertositumeang/lindu-cctv-releases/releases/download/v2.3.2/LINDU-CCTV-OSS-Native-v2.3.2-release.apk",
+  "sha256": "ee86c19c1834883e40a23a0653e0a37f105039a2b31400c4debbb4211bc5c8d7",
+  "changelog": "- Adaptasi animasi 3D BTS CCTV Vision dari halaman Login web app terbaru ke layar Loading (splash) dan halaman Login Android Native\n- Menampilkan grid perspektif 3D, pagar perimeter, menara BTS lattice dengan beacon berkedip, shelter peralatan, siluet manusia berjalan 3D dengan kotak deteksi AI, label PERSON/CAPTURED, pembacaan jarak Z, dan garis scan optik\n- Interaktif: ketuk area tanah untuk mengarahkan target atau ketuk objek untuk efek snapshot CAPTURED dengan gelombang ripple dan shutter flash\n- Tambahan scrim gelap halus di belakang logo dan judul agar tetap tajam dan mudah dibaca di portrait maupun landscape",
   "forceUpdate": false
 }
