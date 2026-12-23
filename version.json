@@ -1,8 +1,8 @@
 {
-  "versionCode": 10,
-  "versionName": "2.3.2",
-  "apkUrl": "https://github.com/robertositumeang/lindu-cctv-releases/releases/download/v2.3.2/LINDU-CCTV-OSS-Native-v2.3.2-release.apk",
-  "sha256": "ee86c19c1834883e40a23a0653e0a37f105039a2b31400c4debbb4211bc5c8d7",
-  "changelog": "- Adaptasi animasi 3D BTS CCTV Vision dari halaman Login web app terbaru ke layar Loading (splash) dan halaman Login Android Native\n- Menampilkan grid perspektif 3D, pagar perimeter, menara BTS lattice dengan beacon berkedip, shelter peralatan, siluet manusia berjalan 3D dengan kotak deteksi AI, label PERSON/CAPTURED, pembacaan jarak Z, dan garis scan optik\n- Interaktif: ketuk area tanah untuk mengarahkan target atau ketuk objek untuk efek snapshot CAPTURED dengan gelombang ripple dan shutter flash\n- Tambahan scrim gelap halus di belakang logo dan judul agar tetap tajam dan mudah dibaca di portrait maupun landscape",
+  "versionCode": 11,
+  "versionName": "2.3.3",
+  "apkUrl": "https://github.com/robertositumeang/lindu-cctv-releases/releases/download/v2.3.3/LINDU-CCTV-OSS-Native-v2.3.3-release.apk",
+  "sha256": "d41855603dd5eee8d961864903a40233a70686c214a048585155ee0c32f699a5",
+  "changelog": "- Penyesuaian teks merek di layar Loading dan Login menjadi LINDU CCTV Apps (footer: LINDU CCTV Apps • v2.3.3)\n- Pesan izin install APK disesuaikan menjadi LINDU CCTV\n- Nama aplikasi di launcher HP tetap LINDU CCTV agar rapi dan tidak terpotong",
   "forceUpdate": false
 }
