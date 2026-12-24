@@ -1,8 +1,8 @@
 {
-  "versionCode": 13,
-  "versionName": "2.3.5",
-  "apkUrl": "https://github.com/robertositumeang/lindu-cctv-releases/releases/download/v2.3.5/LINDU-CCTV-OSS-Native-v2.3.5-release.apk",
-  "sha256": "b58bd29812f6a687ada23e736a16d6258bd623fde6ad453ee02d6ad91b5ffaaf",
-  "changelog": "- Perbaikan total streaming FiberHome (340 site subnet 100.1.0.0/16 & RSU 100.6.0.0/16 kini diizinkan di server OSS, error HTTP 422 teratasi)\n- Optimalisasi routing Paket 10 ke Bridge 2 (latency turun dari ~319 ms ke ~12 ms)\n- Percepatan Live Stream mobile: default kualitas LITE lebih hemat bandwidth & cepat, deteksi koneksi lambat otomatis turun ke LITE setelah 12 detik\n- Efisiensi polling & CPU: lewati decode Base64 untuk frame identik, kurangi RPC status jadi tiap 1 detik, serta start/stop mode Dual secara paralel tanpa saling membatalkan",
+  "versionCode": 14,
+  "versionName": "2.3.6",
+  "apkUrl": "https://github.com/robertositumeang/lindu-cctv-releases/releases/download/v2.3.6/LINDU-CCTV-OSS-Native-v2.3.6-release.apk",
+  "sha256": "a29b9894b7ed4e970ac344c783e3a9bcad2385a591f4bb66d16c6a7a6542deb8",
+  "changelog": "- Adaptive Collapsing Header di halaman Login: saat keyboard terbuka di mode portrait, header biru otomatis mengecil halus sehingga Username, Password, dan tombol Masuk tetap terlihat jelas di atas keyboard\n- Perbaikan navigasi keyboard: tombol Next di Username langsung memindahkan fokus ke Password, dan tombol Done langsung mengirim Login\n- Perbaikan viewport scroll IME di mode portrait dan landscape agar semua field form selalu bisa digulir rapi saat mengetik\n- Tampilan normal saat keyboard tertutup tetap sama persis dengan v2.3.5",
   "forceUpdate": false
 }
